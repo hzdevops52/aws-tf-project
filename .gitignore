@@ -1,0 +1,45 @@
+# ==========================
+# Terraform
+# ==========================
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*.tfvars
+*.tfvars.json
+
+# Terraform lock (optional keep if team project)
+# .terraform.lock.hcl
+
+# ==========================
+# Sensitive Files
+# ==========================
+*.pem
+*.key
+
+# ==========================
+# Environment files
+# ==========================
+.env
+
+# ==========================
+# OS / Editor
+# ==========================
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+
+# AWS CLI
+aws/
+awscliv2.zip
+*.zip
